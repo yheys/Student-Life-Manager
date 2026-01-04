@@ -1,0 +1,1 @@
+Student Life Manager is a Python command-line application designed to help students manage both their academic performance and personal finances. The program allows students to input multiple grades, calculates the average, evaluates performance, and determines whether they can afford a celebration meal based on their budget.
